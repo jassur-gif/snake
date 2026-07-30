@@ -1,0 +1,43 @@
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#14221a">
+  <title>Little Snake</title>
+  <link rel="stylesheet" href="snake.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header>
+      <div class="wordmark">LITTLE<br><em>SNAKE</em></div>
+      <div class="scoreboard"><span>SCORE</span><strong id="score">000</strong></div>
+    </header>
+
+    <section class="game-frame" aria-label="Snake game">
+      <canvas id="game" width="600" height="600" role="img" aria-label="Play snake by swiping up, down, left, or right"></canvas>
+      <div class="start-card" id="start-card">
+        <p class="eyebrow">A TINY PIXEL ADVENTURE</p>
+        <h1>Swipe to<br>slither.</h1>
+        <p>Eat the cherries. Grow longer.<br>Don't touch the wall.</p>
+        <button id="start-button" type="button">START GAME <b>→</b></button>
+        <small>Swipe anywhere on the board to steer</small>
+      </div>
+      <div class="game-over" id="game-over" hidden="">
+        <p class="eyebrow">THAT'S A WRAP</p>
+        <h2>Ouch!</h2>
+        <p>Your little snake made it to <strong id="final-score">0</strong> cherries.</p>
+        <button id="restart-button" type="button">TRY AGAIN <b>↻</b></button>
+      </div>
+    </section>
+
+    <div class="how-to"><span>←</span> SWIPE TO MOVE <span>→</span></div>
+    <div class="controls" aria-label="Game controls">
+      <button data-direction="up" aria-label="Move up">↑</button>
+      <button data-direction="left" aria-label="Move left">←</button>
+      <button data-direction="down" aria-label="Move down">↓</button>
+      <button data-direction="right" aria-label="Move right">→</button>
+    </div>
+  </main>
+  <script src="snake.js"></script>
+
+
+</body><div id="codex-browser-sidebar-comments-root" style="position: fixed; inset: 0px; pointer-events: none; z-index: 2147483647;"></div></html>
